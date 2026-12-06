@@ -1,57 +1,203 @@
-# Docking for macOS
+# LumaDock
 
-A dock for macOS with folders, widgets, window previews and a shortcut back to the original Dock.
-Docking lives in the menu bar; while it is on, Apple’s Dock steps aside, and it comes back as soon as you quit.
+A dock for macOS with folders like on iPhone, widgets, window previews and several docks for home and work. While LumaDock is on, Apple’s Dock steps aside. Press **⌃⌥D** and the original Dock is back.
 
-Author: **Dejan Njegić** · macOS 13 or later · 16 languages
+<p align="center"><img src="docs/icon.png" alt="LumaDock icon: a lighthouse above a glass dock" width="256"></p>
 
-**[Download the latest version](../../releases/latest)**
+*LumaDock was called Docking up to version 2.0.1.*
+
+## Why LumaDock?
+
+The macOS Dock does one thing well and then stops. LumaDock keeps what you like about it (the magnification, the feel, the shortcuts) and adds what you have always been missing.
+
+- **Folders like on iPhone.** Drag one app onto another and you have a folder. Give it a name, a color, a symbol or your own picture.
+- **Widgets right on the dock.** Clock, weather, timer, alarm, stopwatch, calendar, battery, CPU and memory, music, a note, keep awake and desktops, without opening anything.
+- **A dock for every situation.** A Home dock and a Work dock, switched by hand, by schedule, by desktop or by display.
+- **See your windows before you click.** Rest the pointer on an app to see its windows, then bring one forward, minimize it or close it. **⌥Tab** switches between windows, with search.
+- **Your apps, all in one place.** The Launcher shows every app in a window or full screen, with search, categories and folders.
+- **Always a way back.** One shortcut switches between LumaDock and the original Dock. When you quit LumaDock, your Dock comes back exactly as it was.
+- **Native, small and private.** Written in Swift and SwiftUI for Apple Silicon and Intel, in 16 languages, with light and dark mode. No account, no ads and no tracking.
 
 ## Features
 
-- **Magnification like the macOS Dock**, smooth, with neighbours pushed apart.
-- **Folders like on iPhone**: drop one app onto another.
-- **Widgets on the dock**: clock, weather, timer, alarm, stopwatch, calendar, battery, CPU/RAM, music, note, keep awake and desktops.
-- **Several docks (profiles)**, switched by schedule, desktop or display.
-- **Window previews** and an **⌥Tab window switcher** with search. You can choose your own shortcuts.
-- **Badges and progress** on icons, **stacks**, **Trash**, **Downloads**, **recent apps** and a **file shelf**.
-- **Launcher**: all your apps in a window or full screen.
-- **Themes**, positions on every side of the screen, a floating dock or taskbar mode.
-- **Backup** with an optional copy in iCloud Drive, **AppleScript** and a `docking` command for Terminal.
-- **⌃⌥D** switches between Docking and the original Dock.
+- **Magnification like the macOS Dock**: smooth, with neighbours pushed apart.
+- **Folders**: 4 or 9 mini icons; open them as a grid, or as stacks in fan, grid or list view. Drop files on a stack to move them.
+- **Widgets**: clock, weather (Open-Meteo, no account), timer, alarm, stopwatch, calendar, battery, CPU/RAM, music, note, keep awake and desktops.
+- **Several docks (profiles)**: each with its own apps, folders and widgets. Switch from the menu bar, with **⌃⌥1** … **⌃⌥9**, by schedule, per desktop or per display.
+- **Window previews** with Music and Spotify showing the song and Calendar the next events.
+- **⌥Tab window switcher** with search.
+- **Badges and progress** on icons, like on the macOS Dock.
+- **Launcher** (**⌃⌥Space**): all apps with search, categories, folders and pages.
+- **Themes**: 12 themes plus your own colors, saved as `.lumadocktheme` files to share. Bottom, left, right or top, a floating dock, or taskbar mode.
+- **Fit to screen width**, or keep your size and let a long dock scroll.
+- **Trash, Downloads, recent apps and a file shelf**, each of which can be hidden.
+- **Backup and restore**, with an optional copy in iCloud Drive.
+- **AppleScript, Shortcuts and a `lumadock` command** for Terminal.
+- **Languages**: 16 (English, Srpski, Hrvatski, Deutsch, Español, Français, Italiano, Português, Nederlands, Türkçe, Русский, 中文, 日本語, 한국어, العربية, हिन्दी).
+- **An illustrated guide** in every language: menu bar icon › **LumaDock Guide**.
 
-## Free and Pro
+## Free and LumaDock Pro
 
-Every feature works for **15 days** after installing, with no key and no account. The trial runs once per Mac.
-After that, Docking keeps working for free, and a **Docking Pro** license key (one Mac per key) unlocks the rest.
+Every feature works free for **15 days** after you install LumaDock, with no key and no account. The trial can be used once per Mac. After that LumaDock keeps working for free, and a **LumaDock Pro** license key unlocks the rest.
 
-| Always free | Docking Pro |
+| Always free | LumaDock Pro |
 | --- | --- |
 | Dock with magnification, every position | More docks (profiles), schedules, a dock per desktop or display |
 | Folders made by dropping one app on another | Folder names, colors, symbols and pictures |
 | Widgets in their own group at the right end | Widgets anywhere between apps, Desktops widget |
-| 11 themes | Your own theme colors and theme files |
+| 11 themes | Your own theme colors and `.lumadocktheme` files |
 | Trash, Downloads, stacks, file shelf, recent apps | Window previews, ⌥Tab window switcher, Now Playing and agenda |
 | Badges, gestures, fit to screen width | Launcher, floating dock and taskbar mode, recent files |
-| ⌃⌥D and one dock (Home) | Backup and iCloud Drive, AppleScript and the `docking` command |
+| ⌃⌥D and one dock (Home) | Backup and iCloud Drive, AppleScript and the `lumadock` command |
+
+When the trial ends, nothing you made is lost. Your other docks, folder names and looks, widget places and theme stay saved and come back as soon as you activate a key.
+
+**How to buy:** buying through Polar (polar.sh) is **coming soon**: the **Buy LumaDock Pro** button in **Settings › About** will open the checkout. You pay once, with no subscription, and get your license key right after the payment. Paste it in **Settings › About › LumaDock Pro license** and Pro is unlocked.
+
+One key works on one Mac. To move it to another Mac, click **Deactivate on This Mac** on the old one first.
+
+*One download includes both the free and the Pro features.*
+
+## Follow LumaDock
+
+News and tips on Facebook: [LumaDock on Facebook](https://www.facebook.com/profile.php?id=61596785024731)
+
+## Requirements
+
+- macOS 13 Ventura or later.
+- A Mac with Apple Silicon or Intel.
 
 ## Install
 
-1. Download `Docking-<version>.dmg` from [Releases](../../releases), open it and drag **Docking** to **Applications**.
-2. The app is not notarized by Apple. On first launch, right-click **Docking** → **Open** → **Open**.
-   If you only see *Done*, go to System Settings → Privacy & Security and click **Open Anyway**.
-3. Optional, for window previews, the switcher and badges: allow Docking in System Settings → Privacy & Security
-   → **Accessibility** and **Screen & System Audio Recording**.
+1. Download `LumaDock-x.y.z.dmg` from [Releases](../../releases/latest).
+2. Open it and drag **LumaDock** onto **Applications**.
+3. Start LumaDock from Applications. It lives in the menu bar (a small dock icon at the top right) and has no icon in the Dock.
 
-The illustrated guide (16 languages) opens from the menu bar icon → **Docking Guide**.
+Coming from Docking? Install LumaDock and move the old Docking to the Trash. Your docks, folders, widgets, settings, permissions and license come along.
 
-To uninstall: quit Docking (the original Dock comes back), then move it to the Trash.
+### Opening an app that is not notarized
+
+LumaDock is not notarized by Apple, so the first time you open it macOS says it can't check it.
+
+- **macOS 13 and 14:** right-click **LumaDock** in Applications › **Open** › **Open**.
+- **macOS 15 and later** (right-click › Open no longer works there):
+  1. Try to open LumaDock once and close the warning.
+  2. Open **System Settings › Privacy & Security**.
+  3. Scroll down to the message about "LumaDock" and click **Open Anyway**.
+  4. Confirm with your password or Touch ID.
+
+You only have to do this once.
+
+## First launch and permissions
+
+On the first launch LumaDock offers to bring over the apps from your macOS Dock, in the same order. Then its dock appears and Apple’s Dock steps aside.
+
+The dock, folders, widgets and themes need no permission at all. Two permissions are optional and only needed for some features. macOS asks for each only once, and **Settings › Dock › Windows and badges** shows what is still missing:
+
+| Permission | Why LumaDock needs it |
+| --- | --- |
+| **Accessibility** | To bring windows forward, minimize and close them, for the ⌥Tab switcher, and to read badges (like unread mail) |
+| **Screen & System Audio Recording** | To show pictures of windows in the previews and the switcher. Nothing is recorded or saved. macOS applies it after LumaDock restarts |
+
+Turn them on in **System Settings › Privacy & Security**. Some widgets ask for their own permission the first time you use them: the Calendar widget asks for your calendars, the Music widget for control of the Music app, and recent files for your Downloads folder.
+
+## Getting started
+
+- **Add an app:** drag it from Finder or the Launcher onto the dock, or right-click the dock › **Add App…**. Open apps also appear on the right; right-click › **Keep in Dock** to keep one.
+- **Move or remove:** drag an icon to a new place, or drag it up off the dock and let go.
+- **Make a folder:** drag one app onto the middle of another and let go. Right-click the folder to name it and change its color or look (Pro).
+- **Widgets:** **Settings › Widgets** turns them on and puts them in order. With Pro you can drag them anywhere on the dock.
+- **Several docks:** **Settings › Dock › Profiles** adds a dock for work, school or games. Switch from the menu bar, with **⌃⌥1** … **⌃⌥9**, or let a schedule, a desktop or a display choose (Pro).
+- **⌃⌥D** switches between LumaDock and the original macOS Dock at any time.
+- **⌥Tab** opens the window switcher: hold ⌥, press Tab to go on, type to search (Pro).
+- **⌃⌥Space** opens the Launcher (Pro).
+- **Look:** **Settings › Appearance** has themes, size, magnification and position. Every shortcut can be changed in **Settings**.
+
+The full illustrated guide opens from the menu bar icon › **LumaDock Guide**.
+
+## Updates
+
+LumaDock checks the [latest release](../../releases/latest) on GitHub once a day. If a newer version is there, it tells you what is new, and **Download** opens the new `.dmg`. Install it like the first time; your docks and settings stay as they are.
+
+Turn the daily check off, or check now, in **Settings › About › Updates**. All versions are on the [Releases](../../releases) page.
+
+## Uninstall and getting the original Dock back
+
+Quit LumaDock from the menu bar icon › **Quit** (or **Settings › General › Quit LumaDock**). The original Dock comes back exactly as it was. Then move LumaDock to the Trash.
+
+To remove everything LumaDock saved as well, delete `~/Library/Application Support/LumaDock` and run this in Terminal:
+
+```bash
+defaults delete com.dejan.docking
+```
+
+## Troubleshooting
+
+- **I don't see the original Dock any more.** Press **⌃⌥D**, or choose **Show Original Dock** in the menu bar icon. If LumaDock was force-quit, open it once and quit it normally: it puts the Dock back.
+- **Window previews show no pictures.** Turn LumaDock on in **System Settings › Privacy & Security › Screen & System Audio Recording**, then restart LumaDock (**Settings › Dock › Restart LumaDock**).
+- **⌥Tab or badges don't work.** Turn LumaDock on in **Privacy & Security › Accessibility**. If it is already on, turn it off and on again after an update.
+- **macOS won't open the app.** See [Opening an app that is not notarized](#opening-an-app-that-is-not-notarized).
+- **My other docks or folder names are gone.** The trial has ended. They are only hidden and come back with a LumaDock Pro key.
+- **Can I try again after the trial?** No, the trial is once per Mac, also after reinstalling.
 
 ## Privacy
 
-Docking uses no network services except the weather (Open-Meteo, no account) and the license check for
-Docking Pro keys. It collects no data.
+All your docks, folders and settings stay on your Mac. LumaDock connects only to:
+
+- GitHub (`api.github.com`), once a day, to check for a new version. You can turn this off.
+- Open-Meteo, for the weather widget, with the city you choose. No account and no location access.
+- Polar (`api.polar.sh`), only if you enter a LumaDock Pro key: when you activate it, about once a day, and when you remove it. It sends the key, your Mac's name (so you can recognise it among your activations), an anonymous Mac ID (a one-way hash) and the app version.
+
+There are no analytics and no accounts, and nothing else is ever sent.
+
+## Also by Dejan Njegić
+
+**My Battery**: a free menu bar app that shows how your MacBook's battery is really doing. [My Battery on GitHub](https://github.com/DejanVukovar/MyBattery)
+
+## Contact
+
+Dejan Njegić · dejan.njegic@hotmail.com
 
 ## License
 
 Copyright (c) 2026 Dejan Njegić. All rights reserved. The app is free to download and use; the source code is not public.
+
+---
+
+## Srpski
+
+**LumaDock** je dock za macOS sa folderima kao na iPhone-u, widgetima, pregledom prozora i više dokova za kuću i posao. Dok je LumaDock uključen, Apple-ov Dock se sklanja, a **⌃⌥D** ga vraća u svakom trenutku. (Do verzije 2.0.1 aplikacija se zvala Docking.)
+
+**Šta dobijaš**
+
+- **Folderi kao na iPhone-u:** prevuci jednu aplikaciju na drugu. Folder može da dobije ime, boju, simbol ili tvoju sliku.
+- **Widgeti na dock-u:** sat, vreme, tajmer, alarm, štoperica, kalendar, baterija, procesor i memorija, muzika, beleška, ne-spavaj i radne površine.
+- **Više dokova:** Kuća i Posao, menjaju se ručno, po rasporedu, po radnoj površini ili po ekranu.
+- **Pregled prozora** kad zadržiš miša na aplikaciji, **⌥Tab** za prebacivanje između prozora i **Launcher** sa svim aplikacijama.
+- **Teme, položaj, plutajući dock i taskbar,** rezervna kopija u iCloud Drive, AppleScript i naredba `lumadock`.
+- **16 jezika** i uputstvo sa slikama: ikonica u meni traci › **LumaDock uputstvo**.
+
+**Besplatno i Pro**
+
+Sve radi besplatno **15 dana** od instalacije, jednom po Macu. Posle toga LumaDock i dalje radi besplatno, a **LumaDock Pro** ključ otključava ostalo (tabela gore). Kupovina preko Polar-a stiže uskoro. Plaća se jednom, bez pretplate. Jedan ključ važi za jedan Mac; za prebacivanje na drugi Mac prvo klikni **Deaktiviraj na ovom Mac-u** na starom. Kad proba istekne, ništa se ne briše: dokovi, imena foldera i teme se vraćaju čim uneseš ključ.
+
+**Instalacija**
+
+1. Preuzmi `.dmg` iz [Releases](../../releases/latest), otvori ga i prevuci **LumaDock** u **Applications**.
+2. Aplikacija nije notarizovana. Na macOS 13 i 14: desni klik › **Open** › **Open**. Na macOS 15 i novijem: pokušaj da je otvoriš, pa u **System Settings › Privacy & Security** klikni **Open Anyway** pored poruke o "LumaDock". To se radi samo jednom.
+3. Prelaziš sa Docking-a? Instaliraj LumaDock i baci stari Docking u Otpad. Dokovi, podešavanja, dozvole i licenca ostaju.
+
+**Dozvole (nisu obavezne)**
+
+- **Accessibility:** da se prozori dovode napred, smanjuju i zatvaraju, za ⌥Tab i za brojeve na ikonicama.
+- **Screen & System Audio Recording:** za slike prozora u pregledu. Ništa se ne snima niti čuva.
+
+**Ažuriranja:** LumaDock jednom dnevno proverava najnoviju verziju na GitHub-u i nudi preuzimanje. Uključuje se i isključuje u Podešavanja › O aplikaciji.
+
+**Uklanjanje:** izađi iz LumaDock-a (originalni Dock se vraća) i prebaci ga u Otpad.
+
+**Privatnost:** svi podaci ostaju na tvom Macu. Aplikacija se povezuje samo sa GitHub-om (provera nove verzije), Open-Meteo (vremenska prognoza za grad koji izabereš) i Polar-om (samo ako uneseš Pro ključ). Nema analitike ni naloga.
+
+**Prati LumaDock na Facebook-u:** [LumaDock na Facebook-u](https://www.facebook.com/profile.php?id=61596785024731) · **My Battery:** [My Battery na GitHub-u](https://github.com/DejanVukovar/MyBattery)
+
+**Kontakt:** Dejan Njegić · dejan.njegic@hotmail.com
