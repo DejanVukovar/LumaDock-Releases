@@ -53,7 +53,7 @@ Every feature works free for **15 days** after you install LumaDock, with no key
 
 When the trial ends, nothing you made is lost. Your other docks, folder names and looks, widget places and theme stay saved and come back as soon as you activate a key.
 
-**How to buy:** buying through Polar (polar.sh) is **coming soon**: the **Buy LumaDock Pro** button in **Settings › About** will open the checkout. You pay once, with no subscription, and get your license key right after the payment. Paste it in **Settings › About › LumaDock Pro license** and Pro is unlocked.
+**How to buy:** LumaDock Pro costs **14.99 €**, paid once, with no subscription. Click **Buy LumaDock Pro** in **Settings › About** or go straight to the [checkout on Polar](https://buy.polar.sh/polar_cl_xZYfDNinxnIr88n3EPIvIcmgaAfoixkG5P06h1qgoTQ). Your license key (it starts with `LUMA-`) arrives by email right after the payment. Paste it in **Settings › About › LumaDock Pro license** and Pro is unlocked.
 
 One key works on one Mac. To move it to another Mac, click **Deactivate on This Mac** on the old one first.
 
@@ -181,7 +181,7 @@ Copyright (c) 2026 Dejan Njegić. All rights reserved. The app is free to downlo
 
 **Besplatno i Pro**
 
-Sve radi besplatno **15 dana** od instalacije, jednom po Macu. Posle toga LumaDock i dalje radi besplatno, a **LumaDock Pro** ključ otključava ostalo (tabela gore). Kupovina preko Polar-a stiže uskoro. Plaća se jednom, bez pretplate. Jedan ključ važi za jedan Mac; za prebacivanje na drugi Mac prvo klikni **Deaktiviraj na ovom Mac-u** na starom. Kad proba istekne, ništa se ne briše: dokovi, imena foldera i teme se vraćaju čim uneseš ključ.
+Sve radi besplatno **15 dana** od instalacije, jednom po Macu. Posle toga LumaDock i dalje radi besplatno, a **LumaDock Pro** ključ otključava ostalo (tabela gore). LumaDock Pro košta **14,99 €**, plaća se jednom, bez pretplate: dugme **Buy LumaDock Pro** u **Settings › About** ili direktno [na Polar-u](https://buy.polar.sh/polar_cl_xZYfDNinxnIr88n3EPIvIcmgaAfoixkG5P06h1qgoTQ). Ključ (počinje sa `LUMA-`) stiže mejlom odmah posle plaćanja i unosi se u **Settings › About**. Jedan ključ važi za jedan Mac; za prebacivanje na drugi Mac prvo klikni **Deaktiviraj na ovom Mac-u** na starom. Kad proba istekne, ništa se ne briše: dokovi, imena foldera i teme se vraćaju čim uneseš ključ.
 
 **Instalacija**
 
