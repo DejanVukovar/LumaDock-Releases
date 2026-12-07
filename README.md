@@ -22,8 +22,9 @@ The macOS Dock does one thing well and then stops. LumaDock keeps what you like 
 
 - **Magnification like the macOS Dock**: smooth, with neighbours pushed apart.
 - **Folders**: 4 or 9 mini icons; open them as a grid, or as stacks in fan, grid or list view. Drop files on a stack to move them.
-- **Widgets**: clock, weather (Open-Meteo, no account), timer, alarm, stopwatch, calendar, battery, CPU/RAM, music, note, keep awake and desktops.
-- **Several docks (profiles)**: each with its own apps, folders and widgets. Switch from the menu bar, with **⌃⌥1** … **⌃⌥9**, by schedule, per desktop or per display.
+- **Widgets**: clock, weather for where you are or for a city you pick (Open-Meteo, no account), timer, alarm, stopwatch, calendar, battery, CPU/RAM, music, note, keep awake and desktops.
+- **Several docks (profiles)**: each with its own apps, folders and widgets. Switch from the menu bar, with **⌃⌥1** … **⌃⌥9**, by schedule, per desktop or per display. Copy apps, folders and widgets from the main dock to the others: pick them in **Settings › Dock › Profiles › ⋯ › Copy from the Main Dock…**, or right-click an item › **Copy to Dock**. A click on the profile button at the end of the dock goes to the next dock; a right-click lists them all.
+- **Full screen like the macOS Dock**: over a full-screen app the dock hides, and comes in when the pointer rests on the screen edge. You choose how long (0.5 to 5 seconds) in **Settings › General › Full-screen apps**.
 - **Window previews** with Music and Spotify showing the song and Calendar the next events.
 - **⌥Tab window switcher** with search.
 - **Badges and progress** on icons, like on the macOS Dock.
@@ -42,7 +43,7 @@ Every feature works free for **15 days** after you install LumaDock, with no key
 
 | Always free | LumaDock Pro |
 | --- | --- |
-| Dock with magnification, every position | More docks (profiles), schedules, a dock per desktop or display |
+| Dock with magnification, every position | More docks (profiles), schedules, a dock per desktop or display, copying between docks |
 | Folders made by dropping one app on another | Folder names, colors, symbols and pictures |
 | Widgets in their own group at the right end | Widgets anywhere between apps, Desktops widget |
 | 11 themes | Your own theme colors and `.lumadocktheme` files |
@@ -145,7 +146,7 @@ defaults delete com.dejan.docking
 All your docks, folders and settings stay on your Mac. LumaDock connects only to:
 
 - GitHub (`api.github.com`), once a day, to check for a new version. You can turn this off.
-- Open-Meteo, for the weather widget, with the city you choose. No account and no location access.
+- Open-Meteo, for the weather widget, with the city you choose or, if you allow Location access (**Use my location**), your position rounded to about 1 km. Your location is never saved; Apple's place-name lookup turns it into the city name. No account.
 - Polar (`api.polar.sh`), only if you enter a LumaDock Pro key: when you activate it, about once a day, and when you remove it. It sends the key, your Mac's name (so you can recognise it among your activations), an anonymous Mac ID (a one-way hash) and the app version.
 
 There are no analytics and no accounts, and nothing else is ever sent.
@@ -172,7 +173,8 @@ Copyright (c) 2026 Dejan Njegić. All rights reserved. The app is free to downlo
 
 - **Folderi kao na iPhone-u:** prevuci jednu aplikaciju na drugu. Folder može da dobije ime, boju, simbol ili tvoju sliku.
 - **Widgeti na dock-u:** sat, vreme, tajmer, alarm, štoperica, kalendar, baterija, procesor i memorija, muzika, beleška, ne-spavaj i radne površine.
-- **Više dokova:** Kuća i Posao, menjaju se ručno, po rasporedu, po radnoj površini ili po ekranu.
+- **Više dokova:** Kuća i Posao, menjaju se ručno, po rasporedu, po radnoj površini ili po ekranu. Aplikacije, foldere i widgete sa glavnog doka kopiraš u druge: **Podešavanja › Dock › Profili › ⋯ › Kopiraj sa glavnog doka…**, ili desni klik na stavku › **Kopiraj u dok**. Klik na dugme profila na kraju doka prelazi na sledeći dok, a desni klik prikazuje sve.
+- **Ceo ekran kao macOS Dock:** preko aplikacije na celom ekranu dok se sakrije i pojavi se kad mišem staneš na ivicu ekrana; koliko dugo (0,5 do 5 sekundi) biraš u **Podešavanja › Opšte › Aplikacije na celom ekranu**.
 - **Pregled prozora** kad zadržiš miša na aplikaciji, **⌥Tab** za prebacivanje između prozora i **Launcher** sa svim aplikacijama.
 - **Teme, položaj, plutajući dock i taskbar,** rezervna kopija u iCloud Drive, AppleScript i naredba `lumadock`.
 - **16 jezika** i uputstvo sa slikama: ikonica u meni traci › **LumaDock uputstvo**.
@@ -196,7 +198,7 @@ Sve radi besplatno **15 dana** od instalacije, jednom po Macu. Posle toga LumaDo
 
 **Uklanjanje:** izađi iz LumaDock-a (originalni Dock se vraća) i prebaci ga u Otpad.
 
-**Privatnost:** svi podaci ostaju na tvom Macu. Aplikacija se povezuje samo sa GitHub-om (provera nove verzije), Open-Meteo (vremenska prognoza za grad koji izabereš) i Polar-om (samo ako uneseš Pro ključ). Nema analitike ni naloga.
+**Privatnost:** svi podaci ostaju na tvom Macu. Aplikacija se povezuje samo sa GitHub-om (provera nove verzije), Open-Meteo (vremenska prognoza za grad koji izabereš ili, ako dozvoliš lokaciju, za mesto gde si, zaokruženo na oko 1 km i nikad sačuvano) i Polar-om (samo ako uneseš Pro ključ). Nema analitike ni naloga.
 
 **Prati LumaDock na Facebook-u:** [LumaDock na Facebook-u](https://www.facebook.com/profile.php?id=61596785024731) · **My Battery:** [My Battery na GitHub-u](https://github.com/DejanVukovar/MyBattery)
 
