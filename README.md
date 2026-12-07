@@ -70,7 +70,7 @@ News and tips on Facebook: [LumaDock on Facebook](https://www.facebook.com/profi
 
 ## Install
 
-1. Download `LumaDock-x.y.z.dmg` from [Releases](../../releases/latest).
+1. Download `LumaDock.dmg` from [Releases](../../releases/latest).
 2. Open it and drag **LumaDock** onto **Applications**.
 3. Start LumaDock from Applications. It lives in the menu bar (a small dock icon at the top right) and has no icon in the Dock.
 
