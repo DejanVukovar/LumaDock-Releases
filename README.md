@@ -31,7 +31,9 @@ The macOS Dock does one thing well and then stops. LumaDock keeps what you like 
 - **Launcher** (**⌃⌥Space**): all apps with search, categories, folders and pages.
 - **Themes**: 12 themes plus your own colors, saved as `.lumadocktheme` files to share. Bottom, left, right or top, a floating dock, or taskbar mode.
 - **Fit to screen width**, or keep your size and let a long dock scroll.
-- **Trash, Downloads, recent apps and a file shelf**, each of which can be hidden.
+- **Trash, Downloads, recent apps and a file shelf**, each of which can be hidden. Drag a file, folder or app onto the Trash to move it to the Trash (Put Back works in Finder); a disk dropped there is ejected.
+- **Memory use on hover**: rest the pointer on an open app to see how much memory it uses, for example *Safari · 870 MB* (the same number as Activity Monitor, with the app's helper processes). Turn it off in **Settings › Appearance › Show memory usage on hover**.
+- **Import from the macOS Dock** in **Settings › General**, with **Remove duplicate apps** and **Copy diagnostics** if something goes wrong.
 - **Backup and restore**, with an optional copy in iCloud Drive.
 - **AppleScript, Shortcuts and a `lumadock` command** for Terminal.
 - **Languages**: 16 (English, Srpski, Hrvatski, Deutsch, Español, Français, Italiano, Português, Nederlands, Türkçe, Русский, 中文, 日本語, 한국어, العربية, हिन्दी).
@@ -105,7 +107,7 @@ Turn them on in **System Settings › Privacy & Security**. Some widgets ask for
 ## Getting started
 
 - **Add an app:** drag it from Finder or the Launcher onto the dock, or right-click the dock › **Add App…**. Open apps also appear on the right; right-click › **Keep in Dock** to keep one.
-- **Move or remove:** drag an icon to a new place, or drag it up off the dock and let go.
+- **Move or remove:** drag an icon to a new place, or drag it up off the dock and let go. Dropping a dock icon on the Trash also removes it from the dock (the app itself stays).
 - **Make a folder:** drag one app onto the middle of another and let go. Right-click the folder to name it and change its color or look (Pro).
 - **Widgets:** **Settings › Widgets** turns them on and puts them in order. With Pro you can drag them anywhere on the dock.
 - **Several docks:** **Settings › Dock › Profiles** adds a dock for work, school or games. Switch from the menu bar, with **⌃⌥1** … **⌃⌥9**, or let a schedule, a desktop or a display choose (Pro).
@@ -176,6 +178,8 @@ Copyright (c) 2026 Dejan Njegić. All rights reserved. The app is free to downlo
 - **Više dokova:** Kuća i Posao, menjaju se ručno, po rasporedu, po radnoj površini ili po ekranu. Aplikacije, foldere i widgete sa glavnog doka kopiraš u druge: **Podešavanja › Dock › Profili › ⋯ › Kopiraj sa glavnog doka…**, ili desni klik na stavku › **Kopiraj u dok**. Klik na dugme profila na kraju doka prelazi na sledeći dok, a desni klik prikazuje sve.
 - **Ceo ekran kao macOS Dock:** preko aplikacije na celom ekranu dok se sakrije i pojavi se kad mišem staneš na ivicu ekrana; koliko dugo (0,5 do 5 sekundi) biraš u **Podešavanja › Opšte › Aplikacije na celom ekranu**.
 - **Pregled prozora** kad zadržiš miša na aplikaciji, **⌥Tab** za prebacivanje između prozora i **Launcher** sa svim aplikacijama.
+- **Memorija na prelaz mišem:** zadrži miša na otvorenoj aplikaciji i pored imena piše koliko memorije troši (isto kao Activity Monitor). Isključuje se u **Podešavanja › Izgled**.
+- **Smeće:** prevuci fajl, folder ili aplikaciju na kantu i ide u Smeće; disk prevučen na kantu se izbacuje.
 - **Teme, položaj, plutajući dock i taskbar,** rezervna kopija u iCloud Drive, AppleScript i naredba `lumadock`.
 - **16 jezika** i uputstvo sa slikama: ikonica u meni traci › **LumaDock uputstvo**.
 
