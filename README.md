@@ -120,9 +120,11 @@ The full illustrated guide opens from the menu bar icon › **LumaDock Guide**.
 
 ## Updates
 
-LumaDock checks the [latest release](../../releases/latest) on GitHub once a day. If a newer version is there, it tells you what is new, and **Download** opens the new `.dmg`. Install it like the first time; your docks and settings stay as they are.
+From version 2.1.9 LumaDock updates itself. Once a day it checks the [latest release](../../releases/latest) on GitHub, downloads the new version in the background and checks it (its SHA-256 checksum and that it is signed like your copy). It installs it at a quiet moment: when the Mac has not been used for two minutes and nothing is playing, or when you quit LumaDock. LumaDock then opens again by itself and shows "LumaDock updated to …" for a few seconds. Your docks and settings stay as they are. If anything goes wrong, the old version is put back.
 
-Turn the daily check off, or check now, in **Settings › About › Updates**. All versions are on the [Releases](../../releases) page.
+There is nothing to click. To stop updates, turn off **Automatic updates** in **Settings › About › Updates**; **Check for Updates** there installs a new version at once.
+
+If you have version 2.1.8 or older, download and install 2.1.9 by hand once ([LumaDock.dmg](../../releases/latest/download/LumaDock.dmg)); from then on updates come by themselves. All versions are on the [Releases](../../releases) page.
 
 ## Uninstall and getting the original Dock back
 
@@ -147,7 +149,7 @@ defaults delete com.dejan.docking
 
 All your docks, folders and settings stay on your Mac. LumaDock connects only to:
 
-- GitHub (`api.github.com`), once a day, to check for a new version. You can turn this off.
+- GitHub (`api.github.com` and `github.com`), once a day, to check for a new version and download it. You can turn this off.
 - Open-Meteo, for the weather widget, with the city you choose or, if you allow Location access (**Use my location**), your position rounded to about 1 km. Your location is never saved; Apple's place-name lookup turns it into the city name. No account.
 - Polar (`api.polar.sh`), only if you enter a LumaDock Pro key: when you activate it, about once a day, and when you remove it. It sends the key, your Mac's name (so you can recognise it among your activations), an anonymous Mac ID (a one-way hash) and the app version.
 
@@ -198,7 +200,7 @@ Sve radi besplatno **15 dana** od instalacije, jednom po Macu. Posle toga LumaDo
 - **Accessibility:** da se prozori dovode napred, smanjuju i zatvaraju, za ⌥Tab i za brojeve na ikonicama.
 - **Screen & System Audio Recording:** za slike prozora u pregledu. Ništa se ne snima niti čuva.
 
-**Ažuriranja:** LumaDock jednom dnevno proverava najnoviju verziju na GitHub-u i nudi preuzimanje. Uključuje se i isključuje u Podešavanja › O aplikaciji.
+**Ažuriranja:** od verzije 2.1.9 LumaDock se sam ažurira. Jednom dnevno proverava GitHub, u pozadini preuzme i proveri novu verziju i instalira je kad Mac miruje ili kad ugasiš LumaDock, pa se sam ponovo pokrene. Ništa ne treba kliknuti. Isključuje se u Podešavanja › O aplikaciji › Automatska ažuriranja. Ako imaš 2.1.8 ili stariju, 2.1.9 instaliraj jednom ručno.
 
 **Uklanjanje:** izađi iz LumaDock-a (originalni Dock se vraća) i prebaci ga u Otpad.
 
