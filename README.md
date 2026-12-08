@@ -32,7 +32,7 @@ The macOS Dock does one thing well and then stops. LumaDock keeps what you like 
 - **Themes**: 12 themes plus your own colors, saved as `.lumadocktheme` files to share. Bottom, left, right or top, a floating dock, or taskbar mode.
 - **Fit to screen width**, or keep your size and let a long dock scroll.
 - **Trash, Downloads, recent apps and a file shelf**, each of which can be hidden. Drag a file, folder or app onto the Trash to move it to the Trash (Put Back works in Finder); a disk dropped there is ejected.
-- **Memory use on hover**: rest the pointer on an open app to see how much memory it uses, for example *Safari · 870 MB* (the same number as Activity Monitor, with the app's helper processes). Turn it off in **Settings › Appearance › Show memory usage on hover**.
+- **Memory use on hover**: rest the pointer on an open app to see how much memory it uses, for example *Safari · 870 MB* (the same number as Activity Monitor, with the app's helper processes); a folder shows how many of its apps run and their total, and inside an open folder each app shows its own. Turn it off in **Settings › Appearance › Show memory usage on hover**.
 - **Import from the macOS Dock** in **Settings › General**, with **Remove duplicate apps** and **Copy diagnostics** if something goes wrong.
 - **Backup and restore**, with an optional copy in iCloud Drive.
 - **AppleScript, Shortcuts and a `lumadock` command** for Terminal.
