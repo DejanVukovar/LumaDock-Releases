@@ -26,11 +26,15 @@ The macOS Dock does one thing well and then stops. LumaDock keeps what you like 
 - **Three widget sizes**: Small (as wide as an icon), Medium (twice as wide) or Large (four times as wide), in Settings › Widgets or by right-clicking a widget. Wider widgets show more: your next meeting with a Join button, a CPU graph with rings, the song’s cover with controls, round buttons for the timer and stopwatch. Medium and Large are Pro.
 - **Bigger widget panels** (Pro): rest the pointer on a widget for half a second. The calendar shows the month with your events, the clock world clocks and a quick timer, the weather 12 hours, 7 days and more cities, and the system widget smooth graphs and the busiest apps.
 - **Several docks (profiles)**: each with its own apps, folders and widgets. Switch from the menu bar, with **⌃⌥1** … **⌃⌥9**, by schedule, per desktop or per display. Copy apps, folders and widgets from the main dock to the others: pick them in **Settings › Dock › Profiles › ⋯ › Copy from the Main Dock…**, or right-click an item › **Copy to Dock**. A click on the profile button at the end of the dock goes to the next dock; a right-click lists them all.
+- **More docks on screen at once** (Pro): each with its own profile (or only the open apps), place, size, theme and auto-hide, on any edge of any screen (upright on the left and right) or floating anywhere. Press on an empty spot of a dock and drag: only then do the places it can go light up on every screen. Right-click › **Move To** and **Lock Position**. A dock can also fold into one small button that opens when the pointer comes.
+- **Windows don't cover the Dock**: a window that is zoomed or let go over the dock stops at its edge (needs Accessibility).
+- **Only apps on the current desktop**: the open-apps section can follow the desktop you are on.
+- **Other displays**: a display's dock mirrors the main dock or (Pro) shows only the open apps.
 - **Full screen like the macOS Dock**: over a full-screen app the dock hides, and comes in when the pointer rests on the screen edge. You choose how long (0.5 to 5 seconds) in **Settings › General › Full-screen apps**.
 - **Window previews** with Music and Spotify showing the song and Calendar the next events.
 - **⌥Tab window switcher** with search.
 - **Badges and progress** on icons, like on the macOS Dock.
-- **Launcher** (**⌃⌥Space**): all apps with search, categories, folders and pages.
+- **Launcher** (**⌃⌥Space**): all apps with search, categories and pages, and folders you make by dragging one app onto another or from the right-click menu, each with its own name, color, symbol or picture.
 - **Themes**: 12 themes plus your own colors, saved as `.lumadocktheme` files to share. Bottom, left, right or top, a floating dock, or taskbar mode.
 - **Fit to screen width**, or keep your size and let a long dock scroll.
 - **Open apps that don’t fit**: up to 8 open apps sit next to your dock apps; when more are open, a **+N** button shows the rest.
@@ -49,7 +53,8 @@ Every feature works free for **15 days** after you install LumaDock, with no key
 
 | Always free | LumaDock Pro |
 | --- | --- |
-| Dock with magnification, every position | More docks (profiles), schedules, a dock per desktop or display, copying between docks |
+| Dock with magnification, every position, moving docks by dragging | More docks (profiles), several docks on screen at once, folding a dock into a button, schedules, a dock per desktop or display, open-apps-only displays, copying between docks |
+| Windows kept clear of the dock, apps of the current desktop, mirrored displays | |
 | Folders made by dropping one app on another | Folder names, colors, symbols and pictures |
 | Widgets in their own group at the right end | Widgets anywhere between apps, Desktops widget, bigger widget panels, Medium and Large widget sizes, and the clipboard, quick toggles, reminders, color picker, links, sound, file search, web search, downloads, converter, wind, year progress, emoji and voice memo widgets |
 | 11 themes | Your own theme colors and `.lumadocktheme` files |
@@ -183,6 +188,10 @@ Copyright (c) 2026 Dejan Njegić. All rights reserved. The app is free to downlo
 - **Widgeti na dock-u:** sat, vreme, tajmer, alarm, štoperica, kalendar, baterija, procesor i memorija, muzika, beleška, ne-spavaj i radne površine. Sa Pro i pretraga fajlova i interneta, nedavna preuzimanja, konverter valuta i jedinica, vetar sa kompasom, protok godine, emodži i glasovne beleške.
 - **Tri veličine widgeta:** mala (kao ikonica), srednja (2× šira) i velika (4× šira), u **Podešavanja › Widgeti** ili desnim klikom na widget. Srednja i velika su Pro.
 - **Više dokova:** Kuća i Posao, menjaju se ručno, po rasporedu, po radnoj površini ili po ekranu. Aplikacije, foldere i widgete sa glavnog doka kopiraš u druge: **Podešavanja › Dock › Profili › ⋯ › Kopiraj sa glavnog doka…**, ili desni klik na stavku › **Kopiraj u dok**. Klik na dugme profila na kraju doka prelazi na sledeći dok, a desni klik prikazuje sve.
+- **Više dokova na ekranu odjednom** (Pro): svaki sa svojim profilom (ili samo otvorenim aplikacijama), mestom, veličinom, temom i automatskim sakrivanjem, na bilo kojoj ivici bilo kog ekrana (uspravno levo i desno) ili da lebdi. Pritisni na prazno mesto doka i vuci: tek tada se na svim ekranima pojave mesta gde može da stane. Desni klik › **Premesti na** i **Zaključaj položaj**. Dock može i da se skupi u jedno malo dugme koje se otvara kad dođe miš.
+- **Prozori ne prekrivaju dock:** uvećan prozor ili prozor pušten preko doka staje na njegovoj ivici (treba Accessibility).
+- **Samo aplikacije sa trenutnog desktopa** i, na drugim ekranima, isti dock kao glavni ili (Pro) samo otvorene aplikacije.
+- **Folderi u Launcheru:** prevlačenjem ili desnim klikom, sa svojim imenom, bojom, simbolom ili slikom.
 - **Ceo ekran kao macOS Dock:** preko aplikacije na celom ekranu dok se sakrije i pojavi se kad mišem staneš na ivicu ekrana; koliko dugo (0,5 do 5 sekundi) biraš u **Podešavanja › Opšte › Aplikacije na celom ekranu**.
 - **Pregled prozora** kad zadržiš miša na aplikaciji, **⌥Tab** za prebacivanje između prozora i **Launcher** sa svim aplikacijama.
 - **Memorija na prelaz mišem:** zadrži miša na otvorenoj aplikaciji i pored imena piše koliko memorije troši (isto kao Activity Monitor). Isključuje se u **Podešavanja › Izgled**.
