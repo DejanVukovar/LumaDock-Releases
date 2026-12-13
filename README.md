@@ -22,11 +22,11 @@ The macOS Dock does one thing well and then stops. LumaDock keeps what you like 
 
 - **Magnification like the macOS Dock**: smooth, with neighbours pushed apart.
 - **Folders**: 4 or 9 mini icons; open them as a grid, or as stacks in fan, grid or list view. Drop files on a stack to move them.
-- **Widgets**: clock, weather for where you are or for a city you pick (Open-Meteo, no account), timer with Pomodoro, alarm, stopwatch, calendar, battery, system (CPU, memory, disk, network), music, note, keep awake and desktops. With Pro also clipboard history, quick toggles (Wi‑Fi, Bluetooth, dark mode, brightness, keyboard light, lock screen), reminders that sync with your iPhone, a color picker, links, sound (volume and output), file search, web search, recent downloads, a currency and unit converter (daily rates, works offline), wind with a compass, year progress, emoji and voice memos.
+- **Widgets**: clock, weather for where you are or for a city you pick (Open-Meteo, no account), timer with Pomodoro, alarm, stopwatch, calendar, battery, system (CPU, memory, disk, network), music, note, keep awake and desktops. With Pro also clipboard history, quick toggles (Wi‑Fi, Bluetooth, dark mode, brightness, keyboard light, lock screen), reminders that sync with your iPhone, links, sound (volume and output), file search, web search, recent downloads, a currency and unit converter (daily rates, works offline), wind with a compass, year progress, emoji, voice memos and My Progress (your own named tasks that run work and break rounds, several at once).
 - **Three widget sizes**: Small (as wide as an icon), Medium (twice as wide) or Large (four times as wide), in Settings › Widgets or by right-clicking a widget. Wider widgets show more: your next meeting with a Join button, a CPU graph with rings, the song’s cover with controls, round buttons for the timer and stopwatch. Medium and Large are Pro.
 - **Bigger widget panels** (Pro): rest the pointer on a widget for half a second. The calendar shows the month with your events, the clock world clocks and a quick timer, the weather 12 hours, 7 days and more cities, and the system widget smooth graphs and the busiest apps.
 - **Several docks (profiles)**: each with its own apps, folders and widgets. Switch from the menu bar, with **⌃⌥1** … **⌃⌥9**, by schedule, per desktop or per display. Copy apps, folders and widgets from the main dock to the others: pick them in **Settings › Dock › Profiles › ⋯ › Copy from the Main Dock…**, or right-click an item › **Copy to Dock**. A click on the profile button at the end of the dock goes to the next dock; a right-click lists them all.
-- **More docks on screen at once** (Pro): each with its own profile (or only the open apps), place, size, theme and auto-hide, on any edge of any screen (upright on the left and right) or floating anywhere. Press on an empty spot of a dock and drag: only then do the places it can go light up on every screen. Right-click › **Move To** and **Lock Position**. A dock can also fold into one small button that opens when the pointer comes.
+- **More docks on screen at once** (Pro): each with its own shortcuts, apart from your profiles (an AI dock, for example): drag apps, folders and widgets onto it from the Finder, the Launcher or the main dock, drop one app on another for a folder, right-click › **Remove from This Dock** (Finder included). Or let it show only the open apps. Each has its own place, size, theme and auto-hide, on any edge of any screen (upright on the left and right) or floating anywhere. Press on an empty spot of a dock and drag: only then do the places it can go light up on every screen. Right-click › **Move To** and **Lock Position**. A dock can also fold into one small button that opens when the pointer comes. With auto-hide, each dock comes out only at its own edge.
 - **Windows don't cover the Dock**: a window that is zoomed or let go over the dock stops at its edge (needs Accessibility).
 - **Only apps on the current desktop**: the open-apps section can follow the desktop you are on.
 - **Other displays**: a display's dock mirrors the main dock or (Pro) shows only the open apps.
@@ -56,7 +56,7 @@ Every feature works free for **15 days** after you install LumaDock, with no key
 | Dock with magnification, every position, moving docks by dragging | More docks (profiles), several docks on screen at once, folding a dock into a button, schedules, a dock per desktop or display, open-apps-only displays, copying between docks |
 | Windows kept clear of the dock, apps of the current desktop, mirrored displays | |
 | Folders made by dropping one app on another | Folder names, colors, symbols and pictures |
-| Widgets in their own group at the right end | Widgets anywhere between apps, Desktops widget, bigger widget panels, Medium and Large widget sizes, and the clipboard, quick toggles, reminders, color picker, links, sound, file search, web search, downloads, converter, wind, year progress, emoji and voice memo widgets |
+| Widgets in their own group at the right end | Widgets anywhere between apps, Desktops widget, bigger widget panels, Medium and Large widget sizes, and the clipboard, quick toggles, reminders, links, sound, file search, web search, downloads, converter, wind, year progress, emoji, voice memo and My Progress widgets |
 | 11 themes | Your own theme colors and `.lumadocktheme` files |
 | Trash, Downloads, stacks, file shelf, recent apps | Window previews, ⌥Tab window switcher, Now Playing and agenda |
 | Badges, gestures, fit to screen width | Launcher, floating dock and taskbar mode, recent files |
@@ -170,7 +170,7 @@ There are no analytics and no accounts, and nothing else is ever sent.
 
 ## Contact
 
-Dejan Njegić · dejan.njegic@hotmail.com
+Dejan Njegić · dejan.njegic@hotmail.com · [dejanvukovar.github.io](https://dejanvukovar.github.io/)
 
 ## License
 
@@ -185,10 +185,10 @@ Copyright (c) 2026 Dejan Njegić. All rights reserved. The app is free to downlo
 **Šta dobijaš**
 
 - **Folderi kao na iPhone-u:** prevuci jednu aplikaciju na drugu. Folder može da dobije ime, boju, simbol ili tvoju sliku.
-- **Widgeti na dock-u:** sat, vreme, tajmer, alarm, štoperica, kalendar, baterija, procesor i memorija, muzika, beleška, ne-spavaj i radne površine. Sa Pro i pretraga fajlova i interneta, nedavna preuzimanja, konverter valuta i jedinica, vetar sa kompasom, protok godine, emodži i glasovne beleške.
+- **Widgeti na dock-u:** sat, vreme, tajmer, alarm, štoperica, kalendar, baterija, procesor i memorija, muzika, beleška, ne-spavaj i radne površine. Sa Pro i pretraga fajlova i interneta, nedavna preuzimanja, konverter valuta i jedinica, vetar sa kompasom, protok godine, emodži, glasovne beleške i Moj napredak (tvoji zadaci sa imenom: rad, pauza, pa opet; više njih odjednom).
 - **Tri veličine widgeta:** mala (kao ikonica), srednja (2× šira) i velika (4× šira), u **Podešavanja › Widgeti** ili desnim klikom na widget. Srednja i velika su Pro.
 - **Više dokova:** Kuća i Posao, menjaju se ručno, po rasporedu, po radnoj površini ili po ekranu. Aplikacije, foldere i widgete sa glavnog doka kopiraš u druge: **Podešavanja › Dock › Profili › ⋯ › Kopiraj sa glavnog doka…**, ili desni klik na stavku › **Kopiraj u dok**. Klik na dugme profila na kraju doka prelazi na sledeći dok, a desni klik prikazuje sve.
-- **Više dokova na ekranu odjednom** (Pro): svaki sa svojim profilom (ili samo otvorenim aplikacijama), mestom, veličinom, temom i automatskim sakrivanjem, na bilo kojoj ivici bilo kog ekrana (uspravno levo i desno) ili da lebdi. Pritisni na prazno mesto doka i vuci: tek tada se na svim ekranima pojave mesta gde može da stane. Desni klik › **Premesti na** i **Zaključaj položaj**. Dock može i da se skupi u jedno malo dugme koje se otvara kad dođe miš.
+- **Više dokova na ekranu odjednom** (Pro): svaki sa svojim prečicama, odvojeno od profila (npr. dok za AI): prevuci na njega aplikacije, foldere i widgete iz Findera, Launchera ili sa glavnog doka, spusti aplikaciju na aplikaciju za folder, desni klik › **Ukloni sa ovog doka** (i Finder). Ili neka prikazuje samo otvorene aplikacije. Svaki ima svoje mesto, veličinom, temom i automatskim sakrivanjem, na bilo kojoj ivici bilo kog ekrana (uspravno levo i desno) ili da lebdi. Pritisni na prazno mesto doka i vuci: tek tada se na svim ekranima pojave mesta gde može da stane. Desni klik › **Premesti na** i **Zaključaj položaj**. Dock može i da se skupi u jedno malo dugme koje se otvara kad dođe miš. Uz automatsko sakrivanje svaki dock izlazi samo na svojoj ivici.
 - **Prozori ne prekrivaju dock:** uvećan prozor ili prozor pušten preko doka staje na njegovoj ivici (treba Accessibility).
 - **Samo aplikacije sa trenutnog desktopa** i, na drugim ekranima, isti dock kao glavni ili (Pro) samo otvorene aplikacije.
 - **Folderi u Launcheru:** prevlačenjem ili desnim klikom, sa svojim imenom, bojom, simbolom ili slikom.
@@ -222,4 +222,4 @@ Sve radi besplatno **15 dana** od instalacije, jednom po Macu. Posle toga LumaDo
 
 **Prati LumaDock na Facebook-u:** [LumaDock na Facebook-u](https://www.facebook.com/profile.php?id=61596785024731) · **Takođe od Dejana:** [CoreWatt (ranije My Battery)](https://github.com/DejanVukovar/MyBattery)
 
-**Kontakt:** Dejan Njegić · dejan.njegic@hotmail.com
+**Kontakt:** Dejan Njegić · dejan.njegic@hotmail.com · [dejanvukovar.github.io](https://dejanvukovar.github.io/)
