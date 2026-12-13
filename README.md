@@ -22,7 +22,8 @@ The macOS Dock does one thing well and then stops. LumaDock keeps what you like 
 
 - **Magnification like the macOS Dock**: smooth, with neighbours pushed apart.
 - **Folders**: 4 or 9 mini icons; open them as a grid, or as stacks in fan, grid or list view. Drop files on a stack to move them.
-- **Widgets**: clock, weather for where you are or for a city you pick (Open-Meteo, no account), timer, alarm, stopwatch, calendar, battery, CPU/RAM, music, note, keep awake and desktops.
+- **Widgets**: clock, weather for where you are or for a city you pick (Open-Meteo, no account), timer with Pomodoro, alarm, stopwatch, calendar, battery, system (CPU, memory, disk, network), music, note, keep awake and desktops. With Pro also clipboard history, quick toggles (dark mode, Wi‑Fi, lock screen, display sleep), reminders that sync with your iPhone, a color picker, links and sound (volume and output).
+- **Bigger widget panels** (Pro): rest the pointer on a widget for half a second. The calendar shows the month with your events, the clock world clocks and a quick timer, the weather 12 hours, 7 days and more cities, and the system widget smooth graphs and the busiest apps.
 - **Several docks (profiles)**: each with its own apps, folders and widgets. Switch from the menu bar, with **⌃⌥1** … **⌃⌥9**, by schedule, per desktop or per display. Copy apps, folders and widgets from the main dock to the others: pick them in **Settings › Dock › Profiles › ⋯ › Copy from the Main Dock…**, or right-click an item › **Copy to Dock**. A click on the profile button at the end of the dock goes to the next dock; a right-click lists them all.
 - **Full screen like the macOS Dock**: over a full-screen app the dock hides, and comes in when the pointer rests on the screen edge. You choose how long (0.5 to 5 seconds) in **Settings › General › Full-screen apps**.
 - **Window previews** with Music and Spotify showing the song and Calendar the next events.
@@ -31,6 +32,8 @@ The macOS Dock does one thing well and then stops. LumaDock keeps what you like 
 - **Launcher** (**⌃⌥Space**): all apps with search, categories, folders and pages.
 - **Themes**: 12 themes plus your own colors, saved as `.lumadocktheme` files to share. Bottom, left, right or top, a floating dock, or taskbar mode.
 - **Fit to screen width**, or keep your size and let a long dock scroll.
+- **Open apps that don’t fit**: up to 8 open apps sit next to your dock apps; when more are open, a **+N** button shows the rest.
+- **Quick actions**: right-click an open app for **New Window** and **Close All Windows**; right-click a folder to quit or hide all of its apps.
 - **Trash, Downloads, recent apps and a file shelf**, each of which can be hidden. Drag a file, folder or app onto the Trash to move it to the Trash (Put Back works in Finder); a disk dropped there is ejected.
 - **Memory use on hover**: rest the pointer on an open app to see how much memory it uses, for example *Safari · 870 MB* (the same number as Activity Monitor, with the app's helper processes); a folder shows how many of its apps run and their total, and inside an open folder each app shows its own. Turn it off in **Settings › Appearance › Show memory usage on hover**.
 - **Import from the macOS Dock** in **Settings › General**, with **Remove duplicate apps** and **Copy diagnostics** if something goes wrong.
@@ -47,7 +50,7 @@ Every feature works free for **15 days** after you install LumaDock, with no key
 | --- | --- |
 | Dock with magnification, every position | More docks (profiles), schedules, a dock per desktop or display, copying between docks |
 | Folders made by dropping one app on another | Folder names, colors, symbols and pictures |
-| Widgets in their own group at the right end | Widgets anywhere between apps, Desktops widget |
+| Widgets in their own group at the right end | Widgets anywhere between apps, Desktops widget, bigger widget panels and the clipboard, quick toggles, reminders, color picker, links and sound widgets |
 | 11 themes | Your own theme colors and `.lumadocktheme` files |
 | Trash, Downloads, stacks, file shelf, recent apps | Window previews, ⌥Tab window switcher, Now Playing and agenda |
 | Badges, gestures, fit to screen width | Launcher, floating dock and taskbar mode, recent files |
@@ -95,14 +98,14 @@ You only have to do this once.
 
 On the first launch LumaDock offers to bring over the apps from your macOS Dock, in the same order. Then its dock appears and Apple’s Dock steps aside.
 
-The dock, folders, widgets and themes need no permission at all. Two permissions are optional and only needed for some features. macOS asks for each only once, and **Settings › Dock › Windows and badges** shows what is still missing:
+The dock, folders, widgets and themes need no permission at all. Two permissions are optional and only needed for some features. On the first launch LumaDock explains both, one at a time, with a button to allow each; you can skip and come back via **Settings › About › Permissions**:
 
 | Permission | Why LumaDock needs it |
 | --- | --- |
 | **Accessibility** | To bring windows forward, minimize and close them, for the ⌥Tab switcher, and to read badges (like unread mail) |
 | **Screen & System Audio Recording** | To show pictures of windows in the previews and the switcher. Nothing is recorded or saved. macOS applies it after LumaDock restarts |
 
-Turn them on in **System Settings › Privacy & Security**. Some widgets ask for their own permission the first time you use them: the Calendar widget asks for your calendars, the Music widget for control of the Music app, and recent files for your Downloads folder.
+Turn them on in **System Settings › Privacy & Security**. Some widgets ask for their own permission the first time you use them: the Calendar widget asks for your calendars, the Music widget for control of the Music app, the Reminders widget for your reminders, and recent files for your Downloads folder.
 
 ## Getting started
 
@@ -120,9 +123,9 @@ The full illustrated guide opens from the menu bar icon › **LumaDock Guide**.
 
 ## Updates
 
-From version 2.1.9 LumaDock updates itself. Once a day it checks the [latest release](../../releases/latest) on GitHub, downloads the new version in the background and checks it (its SHA-256 checksum and that it is signed like your copy). It installs it at a quiet moment: when the Mac has not been used for two minutes and nothing is playing, or when you quit LumaDock. LumaDock then opens again by itself and shows "LumaDock updated to …" for a few seconds. Your docks and settings stay as they are. If anything goes wrong, the old version is put back.
+From version 2.1.9 LumaDock updates itself. Once a day it checks the [latest release](../../releases/latest) on GitHub, downloads the new version in the background and checks it (its SHA-256 checksum and that it is signed like your copy). When an update is ready, a blue arrow appears at the end of the dock. Click it for **Install Now** or **Later**. Later lasts up to 12 hours; then the arrow turns orange and LumaDock installs the update by itself the next time the Mac is idle (nothing playing), or when you quit LumaDock. LumaDock then opens again and shows "LumaDock updated to …" for a few seconds. Your docks and settings stay as they are. If anything goes wrong, the old version is put back.
 
-There is nothing to click. To stop updates, turn off **Automatic updates** in **Settings › About › Updates**; **Check for Updates** there installs a new version at once.
+To stop automatic installs, turn off **Automatic updates** in **Settings › About › Updates**; a ready update then installs only when you click the arrow. **Check for Updates** there installs a new version at once.
 
 If you have version 2.1.8 or older, download and install 2.1.9 by hand once ([LumaDock.dmg](../../releases/latest/download/LumaDock.dmg)); from then on updates come by themselves. All versions are on the [Releases](../../releases) page.
 
@@ -157,7 +160,7 @@ There are no analytics and no accounts, and nothing else is ever sent.
 
 ## Also by Dejan Njegić
 
-**My Battery**: a free menu bar app that shows how your MacBook's battery is really doing. [My Battery on GitHub](https://github.com/DejanVukovar/MyBattery)
+**Also by Dejan: CoreWatt** (formerly My Battery), a menu bar app that shows how your MacBook's battery and power are really doing. [CoreWatt on GitHub](https://github.com/DejanVukovar/MyBattery)
 
 ## Contact
 
@@ -200,12 +203,12 @@ Sve radi besplatno **15 dana** od instalacije, jednom po Macu. Posle toga LumaDo
 - **Accessibility:** da se prozori dovode napred, smanjuju i zatvaraju, za ⌥Tab i za brojeve na ikonicama.
 - **Screen & System Audio Recording:** za slike prozora u pregledu. Ništa se ne snima niti čuva.
 
-**Ažuriranja:** od verzije 2.1.9 LumaDock se sam ažurira. Jednom dnevno proverava GitHub, u pozadini preuzme i proveri novu verziju i instalira je kad Mac miruje ili kad ugasiš LumaDock, pa se sam ponovo pokrene. Ništa ne treba kliknuti. Isključuje se u Podešavanja › O aplikaciji › Automatska ažuriranja. Ako imaš 2.1.8 ili stariju, 2.1.9 instaliraj jednom ručno.
+**Ažuriranja:** od verzije 2.1.9 LumaDock se sam ažurira. Jednom dnevno proverava GitHub, u pozadini preuzme i proveri novu verziju pa se na kraju doka pojavi plava strelica: klikni za „Instaliraj sada“ ili „Kasnije“. Kasnije traje najviše 12 sati; posle toga LumaDock sam instalira novu verziju kad Mac miruje ili kad ga ugasiš, pa se ponovo pokrene. Automatska instalacija se isključuje u Podešavanja › O aplikaciji › Automatska ažuriranja. Ako imaš 2.1.8 ili stariju, 2.1.9 instaliraj jednom ručno.
 
 **Uklanjanje:** izađi iz LumaDock-a (originalni Dock se vraća) i prebaci ga u Otpad.
 
 **Privatnost:** svi podaci ostaju na tvom Macu. Aplikacija se povezuje samo sa GitHub-om (provera nove verzije), Open-Meteo (vremenska prognoza za grad koji izabereš ili, ako dozvoliš lokaciju, za mesto gde si, zaokruženo na oko 1 km i nikad sačuvano) i Polar-om (samo ako uneseš Pro ključ). Nema analitike ni naloga.
 
-**Prati LumaDock na Facebook-u:** [LumaDock na Facebook-u](https://www.facebook.com/profile.php?id=61596785024731) · **My Battery:** [My Battery na GitHub-u](https://github.com/DejanVukovar/MyBattery)
+**Prati LumaDock na Facebook-u:** [LumaDock na Facebook-u](https://www.facebook.com/profile.php?id=61596785024731) · **Takođe od Dejana:** [CoreWatt (ranije My Battery)](https://github.com/DejanVukovar/MyBattery)
 
 **Kontakt:** Dejan Njegić · dejan.njegic@hotmail.com
