@@ -22,7 +22,8 @@ The macOS Dock does one thing well and then stops. LumaDock keeps what you like 
 
 - **Magnification like the macOS Dock**: smooth, with neighbours pushed apart.
 - **Folders**: 4 or 9 mini icons; open them as a grid, or as stacks in fan, grid or list view. Drop files on a stack to move them.
-- **Widgets**: clock, weather for where you are or for a city you pick (Open-Meteo, no account), timer with Pomodoro, alarm, stopwatch, calendar, battery, system (CPU, memory, disk, network), music, note, keep awake and desktops. With Pro also clipboard history, quick toggles (dark mode, Wi‑Fi, lock screen, display sleep), reminders that sync with your iPhone, a color picker, links and sound (volume and output).
+- **Widgets**: clock, weather for where you are or for a city you pick (Open-Meteo, no account), timer with Pomodoro, alarm, stopwatch, calendar, battery, system (CPU, memory, disk, network), music, note, keep awake and desktops. With Pro also clipboard history, quick toggles (Wi‑Fi, Bluetooth, dark mode, brightness, keyboard light, lock screen), reminders that sync with your iPhone, a color picker, links, sound (volume and output), file search, web search, recent downloads, a currency and unit converter (daily rates, works offline), wind with a compass, year progress, emoji and voice memos.
+- **Three widget sizes**: Small (as wide as an icon), Medium (twice as wide) or Large (four times as wide), in Settings › Widgets or by right-clicking a widget. Wider widgets show more: your next meeting with a Join button, a CPU graph with rings, the song’s cover with controls, round buttons for the timer and stopwatch. Medium and Large are Pro.
 - **Bigger widget panels** (Pro): rest the pointer on a widget for half a second. The calendar shows the month with your events, the clock world clocks and a quick timer, the weather 12 hours, 7 days and more cities, and the system widget smooth graphs and the busiest apps.
 - **Several docks (profiles)**: each with its own apps, folders and widgets. Switch from the menu bar, with **⌃⌥1** … **⌃⌥9**, by schedule, per desktop or per display. Copy apps, folders and widgets from the main dock to the others: pick them in **Settings › Dock › Profiles › ⋯ › Copy from the Main Dock…**, or right-click an item › **Copy to Dock**. A click on the profile button at the end of the dock goes to the next dock; a right-click lists them all.
 - **Full screen like the macOS Dock**: over a full-screen app the dock hides, and comes in when the pointer rests on the screen edge. You choose how long (0.5 to 5 seconds) in **Settings › General › Full-screen apps**.
@@ -50,7 +51,7 @@ Every feature works free for **15 days** after you install LumaDock, with no key
 | --- | --- |
 | Dock with magnification, every position | More docks (profiles), schedules, a dock per desktop or display, copying between docks |
 | Folders made by dropping one app on another | Folder names, colors, symbols and pictures |
-| Widgets in their own group at the right end | Widgets anywhere between apps, Desktops widget, bigger widget panels and the clipboard, quick toggles, reminders, color picker, links and sound widgets |
+| Widgets in their own group at the right end | Widgets anywhere between apps, Desktops widget, bigger widget panels, Medium and Large widget sizes, and the clipboard, quick toggles, reminders, color picker, links, sound, file search, web search, downloads, converter, wind, year progress, emoji and voice memo widgets |
 | 11 themes | Your own theme colors and `.lumadocktheme` files |
 | Trash, Downloads, stacks, file shelf, recent apps | Window previews, ⌥Tab window switcher, Now Playing and agenda |
 | Badges, gestures, fit to screen width | Launcher, floating dock and taskbar mode, recent files |
@@ -105,7 +106,7 @@ The dock, folders, widgets and themes need no permission at all. Two permissions
 | **Accessibility** | To bring windows forward, minimize and close them, for the ⌥Tab switcher, and to read badges (like unread mail) |
 | **Screen & System Audio Recording** | To show pictures of windows in the previews and the switcher. Nothing is recorded or saved. macOS applies it after LumaDock restarts |
 
-Turn them on in **System Settings › Privacy & Security**. Some widgets ask for their own permission the first time you use them: the Calendar widget asks for your calendars, the Music widget for control of the Music app, the Reminders widget for your reminders, and recent files for your Downloads folder.
+Turn them on in **System Settings › Privacy & Security**. Some widgets ask for their own permission the first time you use them: the Calendar widget asks for your calendars, the Music widget for control of the Music app, the Reminders widget for your reminders, recent files and the Recent downloads widget for your Downloads folder, and the Voice memo widget for the microphone (only while you record).
 
 ## Getting started
 
@@ -179,7 +180,8 @@ Copyright (c) 2026 Dejan Njegić. All rights reserved. The app is free to downlo
 **Šta dobijaš**
 
 - **Folderi kao na iPhone-u:** prevuci jednu aplikaciju na drugu. Folder može da dobije ime, boju, simbol ili tvoju sliku.
-- **Widgeti na dock-u:** sat, vreme, tajmer, alarm, štoperica, kalendar, baterija, procesor i memorija, muzika, beleška, ne-spavaj i radne površine.
+- **Widgeti na dock-u:** sat, vreme, tajmer, alarm, štoperica, kalendar, baterija, procesor i memorija, muzika, beleška, ne-spavaj i radne površine. Sa Pro i pretraga fajlova i interneta, nedavna preuzimanja, konverter valuta i jedinica, vetar sa kompasom, protok godine, emodži i glasovne beleške.
+- **Tri veličine widgeta:** mala (kao ikonica), srednja (2× šira) i velika (4× šira), u **Podešavanja › Widgeti** ili desnim klikom na widget. Srednja i velika su Pro.
 - **Više dokova:** Kuća i Posao, menjaju se ručno, po rasporedu, po radnoj površini ili po ekranu. Aplikacije, foldere i widgete sa glavnog doka kopiraš u druge: **Podešavanja › Dock › Profili › ⋯ › Kopiraj sa glavnog doka…**, ili desni klik na stavku › **Kopiraj u dok**. Klik na dugme profila na kraju doka prelazi na sledeći dok, a desni klik prikazuje sve.
 - **Ceo ekran kao macOS Dock:** preko aplikacije na celom ekranu dok se sakrije i pojavi se kad mišem staneš na ivicu ekrana; koliko dugo (0,5 do 5 sekundi) biraš u **Podešavanja › Opšte › Aplikacije na celom ekranu**.
 - **Pregled prozora** kad zadržiš miša na aplikaciji, **⌥Tab** za prebacivanje između prozora i **Launcher** sa svim aplikacijama.
